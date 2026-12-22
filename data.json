@@ -1,0 +1,791 @@
+{
+  "project": "YouTubeConveyor",
+  "bot_username": "yt_conveyor_studio_bot",
+  "version": "0.1.0",
+  "stats": {
+    "modules": 6,
+    "mit_skills": 56,
+    "own_ru": 20,
+    "own_en": 20
+  },
+  "modules": [
+    {
+      "id": "01_niche_research",
+      "title": "01. Ниша, тренды и анализ конкурентов",
+      "short_title": "01. Ниша и конкуренты",
+      "description": "Поиск и валидация ниши, анализ конкурентов, майнинг комментариев, тренды, оценка рисков и монетизации канала.",
+      "skills": [
+        {
+          "slug": "niche-finder",
+          "title_ru": "Поиск прибыльных ниш",
+          "desc_ru": "Находит перспективные ниши для YouTube-канала без лица с оценкой потенциала.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": true
+        },
+        {
+          "slug": "niche-validator",
+          "title_ru": "Валидация ниши",
+          "desc_ru": "Проверяет нишу до запуска: спрос, конкуренция, риски и запас тем.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "niche-bending",
+          "title_ru": "Гибридные ниши (скрещивание)",
+          "desc_ru": "Комбинирует популярные форматы, чтобы выделиться среди конкурентов.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "reverse-engineer-channel",
+          "title_ru": "Разбор канала конкурента",
+          "desc_ru": "Разбирает успешный канал: темы, упаковку, длительность и паттерны роста.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "reverse-engineer-niche",
+          "title_ru": "Разбор всей ниши",
+          "desc_ru": "Анализирует лидеров ниши и выводит формулу рабочего формата.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "comment-mining",
+          "title_ru": "Майнинг идей из комментариев",
+          "desc_ru": "Вытаскивает боли, вопросы и готовые темы роликов из комментариев зрителей.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "trend-report",
+          "title_ru": "Отчёт по трендам",
+          "desc_ru": "Собирает растущие темы и свежие форматы для быстрого запуска.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "video-ideation",
+          "title_ru": "Генератор идей роликов",
+          "desc_ru": "Придумывает пачку сильных тем и углов подачи под выбранную нишу.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "audit-channel-risk",
+          "title_ru": "Проверка рисков канала",
+          "desc_ru": "Оценивает риски монетизации, авторских прав и ограничений YouTube.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "revenue-maxxing",
+          "title_ru": "Максимизация дохода канала",
+          "desc_ru": "Подбирает способы монетизации сверх рекламы: спонсоры, продукты, воронки.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "02_script_hooks_retention",
+      "title": "02. Сценарии, хуки и удержание зрителей",
+      "short_title": "02. Сценарии, хуки и удержание",
+      "description": "Написание сценариев под любой формат (документалка, стикмен, топ-5, истории, Shorts), хуки, петли внимания и аудит удержания.",
+      "skills": [
+        {
+          "slug": "yt-script",
+          "title_ru": "Сценарий YouTube-ролика",
+          "desc_ru": "Пишет структурированный сценарий с темпом, переходами и удержанием.",
+          "license": "MIT",
+          "source_repo": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "demo": true
+        },
+        {
+          "slug": "yt-retention",
+          "title_ru": "Аудит удержания сценария",
+          "desc_ru": "Находит места, где зрители уходят, и усиливает интригу.",
+          "license": "MIT",
+          "source_repo": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "demo": false
+        },
+        {
+          "slug": "yt-viral",
+          "title_ru": "Вирусная концепция ролика",
+          "desc_ru": "Пересобирает идею и подачу так, чтобы ролик хотелось досмотреть и репостнуть.",
+          "license": "MIT",
+          "source_repo": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "demo": false
+        },
+        {
+          "slug": "yt-plan",
+          "title_ru": "Контент-план канала",
+          "desc_ru": "Строит план выпусков по рубрикам, частоте и росту охватов.",
+          "license": "MIT",
+          "source_repo": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "demo": false
+        },
+        {
+          "slug": "yt-hook-scripter",
+          "title_ru": "Генератор хуков (первые 30 с)",
+          "desc_ru": "Создаёт цепляющие начала роликов по проверенным формулам удержания.",
+          "license": "MIT",
+          "source_repo": "https://github.com/sergebulaev/youtube-skills",
+          "demo": false
+        },
+        {
+          "slug": "youtube-script-writer",
+          "title_ru": "Сценарист YouTube (полный цикл)",
+          "desc_ru": "Пишет сценарий с открытыми петлями, B-roll пометками и самопроверкой.",
+          "license": "MIT",
+          "source_repo": "https://github.com/milad-ahmd/youtube-script-writer",
+          "demo": false
+        },
+        {
+          "slug": "shorts-hook-retention-script",
+          "title_ru": "Сценарий и хуки для Shorts",
+          "desc_ru": "Собирает короткий ролик с жёстким хуком в первые 2 секунды и петлёй досмотра.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "claude-youtube",
+          "title_ru": "Комбайн YouTube (стратегия)",
+          "desc_ru": "Комплексный помощник по YouTube: сценарии, хуки, превью, аудит и шаблоны каналов.",
+          "license": "MIT",
+          "source_repo": "https://github.com/AgriciDaniel/claude-youtube",
+          "demo": false
+        },
+        {
+          "slug": "viral-hooks",
+          "title_ru": "Вирусные хуки для видео",
+          "desc_ru": "Подборка психологических схем захвата внимания с первых секунд.",
+          "license": "MIT",
+          "source_repo": "https://github.com/vyralcontent/content-skills",
+          "demo": false
+        },
+        {
+          "slug": "viral-short-form",
+          "title_ru": "Структура вирусного короткого видео",
+          "desc_ru": "Строит сценарий для Reels/Shorts/TikTok: хук → эскалация → финал.",
+          "license": "MIT",
+          "source_repo": "https://github.com/vyralcontent/content-skills",
+          "demo": false
+        },
+        {
+          "slug": "viral-youtube-shorts",
+          "title_ru": "Оптимизация YouTube Shorts",
+          "desc_ru": "Адаптирует идею и сценарий именно под алгоритмы и темп YouTube Shorts.",
+          "license": "MIT",
+          "source_repo": "https://github.com/vyralcontent/content-skills",
+          "demo": false
+        },
+        {
+          "slug": "viral-captions-and-ctas",
+          "title_ru": "Подписи и призывы к действию",
+          "desc_ru": "Пишет описания и естественные призывы к подписке, лайку или переходу по ссылке.",
+          "license": "MIT",
+          "source_repo": "https://github.com/vyralcontent/content-skills",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "03_voice_audio",
+      "title": "03. Озвучка, голос и мастеринг звука",
+      "short_title": "03. Озвучка и звук",
+      "description": "Подготовка текста под ИИ-диктора, паузы и эмоции, ElevenLabs-пайплайн, фоновая музыка с auto-ducking и мастеринг -14 LUFS.",
+      "skills": [
+        {
+          "slug": "elevenlabs-remotion-skill",
+          "title_ru": "Озвучка ElevenLabs + тайминги",
+          "desc_ru": "Готовит озвучку сцен через ElevenLabs с пресетами голосов и синхронизацией.",
+          "license": "MIT",
+          "source_repo": "https://github.com/Maartenlouis/elevenlabs-remotion-skill",
+          "demo": true
+        },
+        {
+          "slug": "elevenlabs-voice-pacing-formatter",
+          "title_ru": "Разметка текста под ИИ-голос",
+          "desc_ru": "Расставляет паузы, ритм, ударения и числа словами для естественной озвучки.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "ffmpeg-lufs-voiceover-mastering",
+          "title_ru": "Мастеринг голоса (-14 LUFS)",
+          "desc_ru": "Настраивает громкость и чистоту диктора под стандарт YouTube через FFmpeg.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "ffmpeg-bgm-auto-duck-loop",
+          "title_ru": "Фоновая музыка с приглушением",
+          "desc_ru": "Зацикливает фон и автоматически приглушает музыку под голос диктора.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "04_visual_animation",
+      "title": "04. Визуал, анимация и ИИ-видео (под любой стиль)",
+      "short_title": "04. Визуал и ИИ-видео",
+      "description": "Раскадровка безликих видео, стикмен, 2D-мультики, документальный стиль, Sora/Kling/Veo/Seedance, Midjourney/Flux, code-motion.",
+      "skills": [
+        {
+          "slug": "faceless-youtube-storyboard",
+          "title_ru": "Раскадровка видео без лица",
+          "desc_ru": "Превращает сценарий в таблицу сцен с описанием каждого кадра.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": true
+        },
+        {
+          "slug": "stickman-video-director-faceless",
+          "title_ru": "Режиссёр стикмен-анимации",
+          "desc_ru": "Собирает сценарий, сцены и визуальный стиль для роликов со стикменом.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "ai-camera-motion-prompt-director",
+          "title_ru": "Промпты движения камеры",
+          "desc_ru": "Превращает статичный кадр в киношное движение камеры для ИИ-видео.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "moneyprinterturbo-faceless-pipeline",
+          "title_ru": "Конвейер безликих роликов",
+          "desc_ru": "Автоматизирует сборку безликого видео от сценария до готового рендера.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "shortfilm-prompt",
+          "title_ru": "Кинематографичные промпты (Sora/Kling/Veo)",
+          "desc_ru": "Генерирует детальные промпты и жанровые шаблоны для ИИ-видео.",
+          "license": "MIT",
+          "source_repo": "https://github.com/jnMetaCode/ai-shortfilm-prompts",
+          "demo": false
+        },
+        {
+          "slug": "realistic-video-prompting",
+          "title_ru": "Реалистичное и док-видео (ИИ)",
+          "desc_ru": "Пишет промпты под живую съёмку, документалистику и естественный свет.",
+          "license": "MIT",
+          "source_repo": "https://github.com/HiAPIAI/realistic-video-prompting",
+          "demo": false
+        },
+        {
+          "slug": "code-motion",
+          "title_ru": "Анимация и туториалы кодом",
+          "desc_ru": "Создаёт графику, объяснялки и анимационные сцены через код + озвучку.",
+          "license": "MIT",
+          "source_repo": "https://github.com/savepong/code-motion-skill",
+          "demo": false
+        },
+        {
+          "slug": "image-generation",
+          "title_ru": "Промпты для картинок (MJ/Flux)",
+          "desc_ru": "Универсальный генератор точных промптов для Midjourney, Flux и аналогов.",
+          "license": "MIT",
+          "source_repo": "https://github.com/ahmedraza28/image-generation-skill",
+          "demo": false
+        },
+        {
+          "slug": "cartoonsmith",
+          "title_ru": "Студия 2D-мультфильмов",
+          "desc_ru": "Собирает персонажей, сцены и визуальный стиль для анимационных роликов.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TheNoumanDev/zero-dollar-studio",
+          "demo": false
+        },
+        {
+          "slug": "make-video",
+          "title_ru": "Сборка ролика от идеи до видео",
+          "desc_ru": "Пошаговый пайплайн создания готового видео из идеи с ИИ-агентом.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TheNoumanDev/zero-dollar-studio",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "05_editing_mp4",
+      "title": "05. Автомонтаж до готового MP4 и нарезка Shorts",
+      "short_title": "05. Автомонтаж в MP4 и Shorts",
+      "description": "Черновой монтаж через FFmpeg, вырезка пауз, субтитры в safe-zone, нарезка подкаста/длинного ролика в Shorts, проверка качества.",
+      "skills": [
+        {
+          "slug": "video-editing-skill",
+          "title_ru": "Автомонтаж FFmpeg (-14 LUFS)",
+          "desc_ru": "Вырезает паузы, ставит субтитры, главы YouTube и собирает черновой MP4.",
+          "license": "MIT",
+          "source_repo": "https://github.com/social-media-skills/video-editing-skill",
+          "demo": true
+        },
+        {
+          "slug": "faster-whisper-karaoke-silence-cutter",
+          "title_ru": "Вырезка пауз + караоке-субтитры",
+          "desc_ru": "Транскрибирует речь, режет тишину и делает динамичные субтитры.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "shorts-safezone-ass-caption-engine",
+          "title_ru": "Субтитры Shorts в safe-zone",
+          "desc_ru": "Накладывает читаемые субтитры так, чтобы их не перекрывал интерфейс YouTube.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "podcast-to-shorts-clip-selector",
+          "title_ru": "Нарезка подкастов в Shorts",
+          "desc_ru": "Находит самые сильные 30–60 секундные фрагменты в длинном видео.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "remotion-astra-vertical-shorts-qc",
+          "title_ru": "Проверка качества Shorts",
+          "desc_ru": "Контролирует вёрстку, тайминги и читаемость вертикальных роликов перед рендером.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "one-to-ten-video-repurposing-engine",
+          "title_ru": "1 видео → 10 форматов",
+          "desc_ru": "Переупаковывает один длинный выпуск в серию Shorts, постов и нарезок.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "snipshorts",
+          "title_ru": "Быстрая нарезка клипов Shorts",
+          "desc_ru": "Превращает длинную запись в готовые вертикальные клипы.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TheNoumanDev/zero-dollar-studio",
+          "demo": false
+        },
+        {
+          "slug": "edit-footage",
+          "title_ru": "Черновой монтаж исходников",
+          "desc_ru": "Помогает разобрать сырые клипы, убрать брак и собрать структуру ролика.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TheNoumanDev/zero-dollar-studio",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "06_packaging_seo",
+      "title": "06. Превью, заголовки, SEO и проверка перед публикацией",
+      "short_title": "06. Превью, заголовки и SEO",
+      "description": "Формулы кликабельных названий, концепты превью, CTR-аудит, SEO-описание, главы, упаковка и чек-лист Shorts.",
+      "skills": [
+        {
+          "slug": "thumbnail-concepts",
+          "title_ru": "Концепты кликабельных превью",
+          "desc_ru": "Придумывает визуальные идеи обложек с высоким CTR и минимумом текста.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": true
+        },
+        {
+          "slug": "title-formulas",
+          "title_ru": "Формулы названий (CTR)",
+          "desc_ru": "Собирает сильные заголовки по проверенным формулам любопытства и пользы.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "yt-title-optimizer",
+          "title_ru": "Улучшение заголовков",
+          "desc_ru": "Проверяет и усиливает варианты названий под кликабельность и поиск.",
+          "license": "MIT",
+          "source_repo": "https://github.com/sergebulaev/youtube-skills",
+          "demo": false
+        },
+        {
+          "slug": "yt-thumbnail-brief",
+          "title_ru": "ТЗ на превью / обложку",
+          "desc_ru": "Составляет чёткое задание на обложку для дизайнера или нейросети.",
+          "license": "MIT",
+          "source_repo": "https://github.com/sergebulaev/youtube-skills",
+          "demo": false
+        },
+        {
+          "slug": "yt-description-writer",
+          "title_ru": "SEO-описание для YouTube",
+          "desc_ru": "Пишет оптимизированное описание с ключами, структурой и призывом к действию.",
+          "license": "MIT",
+          "source_repo": "https://github.com/sergebulaev/youtube-skills",
+          "demo": false
+        },
+        {
+          "slug": "yt-seo",
+          "title_ru": "YouTube SEO (ключи и теги)",
+          "desc_ru": "Подбирает поисковые фразы, структуру описания и теги для ролика.",
+          "license": "MIT",
+          "source_repo": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "demo": false
+        },
+        {
+          "slug": "yt-chapters",
+          "title_ru": "Тайм-коды и главы ролика",
+          "desc_ru": "Разбивает выпуск на логичные главы с понятными названиями для YouTube.",
+          "license": "MIT",
+          "source_repo": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "demo": false
+        },
+        {
+          "slug": "yt-package",
+          "title_ru": "Полная упаковка выпуска",
+          "desc_ru": "Собирает вместе название, превью, описание и план первых секунд.",
+          "license": "MIT",
+          "source_repo": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "demo": false
+        },
+        {
+          "slug": "yt-audit",
+          "title_ru": "Аудит YouTube-канала",
+          "desc_ru": "Проверяет упаковку, хуки, ритм и выдаёт конкретный план улучшений.",
+          "license": "MIT",
+          "source_repo": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "demo": false
+        },
+        {
+          "slug": "youtube-title-thumbnail-ctr-lab",
+          "title_ru": "Тестирование связки название + превью",
+          "desc_ru": "Оценивает, как название и обложка работают в паре на клик (CTR).",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "youtube-shorts-originality-firstframe-audit",
+          "title_ru": "Аудит первого кадра Shorts",
+          "desc_ru": "Проверяет оригинальность и силу первого кадра вертикального ролика.",
+          "license": "MIT",
+          "source_repo": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+          "demo": false
+        },
+        {
+          "slug": "youtube-skill-seo",
+          "title_ru": "Продвижение и SEO YouTube",
+          "desc_ru": "Полный цикл подготовки метаданных и проверки видимости ролика в поиске.",
+          "license": "MIT",
+          "source_repo": "https://github.com/social-media-skills/youtube-skill",
+          "demo": false
+        }
+      ]
+    }
+  ],
+  "own_cards": [
+    {
+      "id": "RU-P001",
+      "lang": "ru",
+      "title": "Раскадровка анимации со стикменом",
+      "category": "animation",
+      "license": "own"
+    },
+    {
+      "id": "RU-P002",
+      "lang": "ru",
+      "title": "Бесшовная анимация персонажа в покое (Image-to-Video)",
+      "category": "animation",
+      "license": "own"
+    },
+    {
+      "id": "RU-P003",
+      "lang": "ru",
+      "title": "ТЗ на моушн-анимацию появления логотипа",
+      "category": "animation",
+      "license": "own"
+    },
+    {
+      "id": "RU-P004",
+      "lang": "ru",
+      "title": "Шот-лист аниме-боя + промты для видео",
+      "category": "animation",
+      "license": "own"
+    },
+    {
+      "id": "RU-P013",
+      "lang": "ru",
+      "title": "Лист-референс персонажа для стабильного образа",
+      "category": "image",
+      "license": "own"
+    },
+    {
+      "id": "RU-P014",
+      "lang": "ru",
+      "title": "Промт фоновой музыки для Suno / Udio",
+      "category": "music",
+      "license": "own"
+    },
+    {
+      "id": "RU-P009",
+      "lang": "ru",
+      "title": "План выпуска интервью-подкаста",
+      "category": "podcast",
+      "license": "own"
+    },
+    {
+      "id": "RU-P010",
+      "lang": "ru",
+      "title": "Сценарий подкаста на двух ведущих (для ИИ-голосов)",
+      "category": "podcast",
+      "license": "own"
+    },
+    {
+      "id": "RU-P011",
+      "lang": "ru",
+      "title": "Поиск клипов для шортсов в подкасте",
+      "category": "podcast",
+      "license": "own"
+    },
+    {
+      "id": "RU-P015",
+      "lang": "ru",
+      "title": "Пакет: заголовки, описание и теги для YouTube",
+      "category": "seo",
+      "license": "own"
+    },
+    {
+      "id": "RU-P008",
+      "lang": "ru",
+      "title": "Шортс на 45 секунд с крючками удержания",
+      "category": "shorts",
+      "license": "own"
+    },
+    {
+      "id": "RU-P012",
+      "lang": "ru",
+      "title": "Концепты кликабельных превью + промты для картинок",
+      "category": "thumbnail",
+      "license": "own"
+    },
+    {
+      "id": "RU-P005",
+      "lang": "ru",
+      "title": "Сценарий документального ролика без лица",
+      "category": "video",
+      "license": "own"
+    },
+    {
+      "id": "RU-P006",
+      "lang": "ru",
+      "title": "Генератор кинематографичных промтов для видео-нейросетей",
+      "category": "video",
+      "license": "own"
+    },
+    {
+      "id": "RU-P007",
+      "lang": "ru",
+      "title": "Структура ролика «Топ-5»",
+      "category": "video",
+      "license": "own"
+    },
+    {
+      "id": "RU-P016",
+      "lang": "ru",
+      "title": "Текст для озвучки с тегами эмоций для ИИ-голоса",
+      "category": "voice",
+      "license": "own"
+    },
+    {
+      "id": "RU-S001",
+      "lang": "ru",
+      "title": "Сценарист YouTube-роликов",
+      "category": "video",
+      "license": "own"
+    },
+    {
+      "id": "RU-S002",
+      "lang": "ru",
+      "title": "Фабрика шортсов",
+      "category": "shorts",
+      "license": "own"
+    },
+    {
+      "id": "RU-S003",
+      "lang": "ru",
+      "title": "Продюсер подкастов",
+      "category": "podcast",
+      "license": "own"
+    },
+    {
+      "id": "RU-S004",
+      "lang": "ru",
+      "title": "Режиссёр промтов для ИИ-видео",
+      "category": "animation",
+      "license": "own"
+    },
+    {
+      "id": "EN-P001",
+      "lang": "en",
+      "title": "Stickman Explainer Animation Storyboard",
+      "category": "animation",
+      "license": "own"
+    },
+    {
+      "id": "EN-P002",
+      "lang": "en",
+      "title": "Seamless Character Idle Loop (Image-to-Video)",
+      "category": "animation",
+      "license": "own"
+    },
+    {
+      "id": "EN-P003",
+      "lang": "en",
+      "title": "Logo Reveal Motion Design Spec",
+      "category": "animation",
+      "license": "own"
+    },
+    {
+      "id": "EN-P004",
+      "lang": "en",
+      "title": "Anime Action Sequence Shot List + Video Prompts",
+      "category": "animation",
+      "license": "own"
+    },
+    {
+      "id": "EN-P013",
+      "lang": "en",
+      "title": "Consistent Character Reference Sheet",
+      "category": "image",
+      "license": "own"
+    },
+    {
+      "id": "EN-P014",
+      "lang": "en",
+      "title": "Background Track Prompt for Suno / Udio",
+      "category": "music",
+      "license": "own"
+    },
+    {
+      "id": "EN-P009",
+      "lang": "en",
+      "title": "Interview Podcast Episode Planner",
+      "category": "podcast",
+      "license": "own"
+    },
+    {
+      "id": "EN-P010",
+      "lang": "en",
+      "title": "Two-Host Conversational Podcast Script (AI Voices)",
+      "category": "podcast",
+      "license": "own"
+    },
+    {
+      "id": "EN-P011",
+      "lang": "en",
+      "title": "Podcast-to-Shorts Clip Finder",
+      "category": "podcast",
+      "license": "own"
+    },
+    {
+      "id": "EN-P015",
+      "lang": "en",
+      "title": "YouTube Title, Description & Tags Pack",
+      "category": "seo",
+      "license": "own"
+    },
+    {
+      "id": "EN-P008",
+      "lang": "en",
+      "title": "45-Second Short with Retention Hooks",
+      "category": "shorts",
+      "license": "own"
+    },
+    {
+      "id": "EN-P012",
+      "lang": "en",
+      "title": "High-CTR Thumbnail Concepts + Image Prompts",
+      "category": "thumbnail",
+      "license": "own"
+    },
+    {
+      "id": "EN-P005",
+      "lang": "en",
+      "title": "Faceless YouTube Documentary Script",
+      "category": "video",
+      "license": "own"
+    },
+    {
+      "id": "EN-P006",
+      "lang": "en",
+      "title": "Cinematic B-Roll Prompt Generator for Text-to-Video",
+      "category": "video",
+      "license": "own"
+    },
+    {
+      "id": "EN-P007",
+      "lang": "en",
+      "title": "Top-5 Countdown Video Blueprint",
+      "category": "video",
+      "license": "own"
+    },
+    {
+      "id": "EN-P016",
+      "lang": "en",
+      "title": "Voiceover Script with Emotion Tags for AI Voice",
+      "category": "voice",
+      "license": "own"
+    },
+    {
+      "id": "EN-S001",
+      "lang": "en",
+      "title": "YouTube Video Scripter",
+      "category": "video",
+      "license": "own"
+    },
+    {
+      "id": "EN-S002",
+      "lang": "en",
+      "title": "Shorts Factory",
+      "category": "shorts",
+      "license": "own"
+    },
+    {
+      "id": "EN-S003",
+      "lang": "en",
+      "title": "Podcast Producer",
+      "category": "podcast",
+      "license": "own"
+    },
+    {
+      "id": "EN-S004",
+      "lang": "en",
+      "title": "AI Video Prompt Director",
+      "category": "animation",
+      "license": "own"
+    }
+  ]
+}

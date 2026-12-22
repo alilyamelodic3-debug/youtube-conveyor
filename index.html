@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>YouTubeConveyor — Конвейер безликого YouTube</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="badge">YouTubeConveyor · v0.1</span>
+        <span class="badge badge-soft" id="statsPill">Загрузка…</span>
+      </div>
+      <h1>Конвейер безликого YouTube</h1>
+      <p class="subtitle">От выбора ниши и сценария до озвучки, визуала, монтажа в MP4 и упаковки — всё в одном месте.</p>
+    </header>
+
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Поиск: RU-P004, хуки, превью, монтаж, shorts…" autocomplete="off">
+    </div>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-tab="modules">🎬 6 модулей</button>
+      <button class="tab" data-tab="demo">🆓 Бесплатно</button>
+      <button class="tab" data-tab="own_ru">⭐ Мои RU</button>
+      <button class="tab" data-tab="own_en">🌐 EN</button>
+    </nav>
+
+    <main id="content" class="content"></main>
+
+    <footer class="footer">
+      <p>Цифровой доступ внутри Telegram — только через <strong>Telegram Stars (XTR)</strong>. Оплата картой/₽ — на внешнем сайте с активацией ключа в боте.</p>
+      <button class="btn btn-primary" id="openBotBtn">Открыть бота @yt_conveyor_studio_bot</button>
+    </footer>
+  </div>
+
+  <!-- Модальная карточка -->
+  <div class="sheet-backdrop" id="sheetBackdrop" hidden>
+    <div class="sheet" role="dialog" aria-modal="true">
+      <div class="sheet-handle"></div>
+      <div class="sheet-head">
+        <span class="badge" id="sheetBadge"></span>
+        <button class="close-btn" id="sheetClose" aria-label="Закрыть">✕</button>
+      </div>
+      <h2 id="sheetTitle"></h2>
+      <p class="sheet-desc" id="sheetDesc"></p>
+      <div class="sheet-meta" id="sheetMeta"></div>
+      <div class="sheet-actions">
+        <button class="btn btn-primary" id="sheetActionBtn">Забрать в боте</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
