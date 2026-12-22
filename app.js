@@ -133,13 +133,42 @@ function render() {
   elContent.innerHTML = "";
 
   if (q) {
-    const ownHits = DATA.own_cards.filter(c =>
-      c.lang === "ru" && `${c.id} ${c.title} ${c.category}`.toLowerCase().includes(q)
-    );
+    const seen = new Set();
+    const ownHits = [];
     const skillHits = [];
+
+    // 1. Поиск по живым запросам/интентам (роблокс, 3д, 2д, клод код, монетизация и т.д.)
+    for (const intent of (DATA.intents || [])) {
+      if ((intent.keywords || []).some(kw => q.includes(kw) || kw.includes(q))) {
+        for (const cid of (intent.own_refs || [])) {
+          const c = DATA.own_cards.find(x => x.id === cid);
+          if (c && !seen.has("own:" + c.id)) {
+            seen.add("own:" + c.id);
+            ownHits.push(c);
+          }
+        }
+        for (const [modId, slug] of (intent.skill_refs || [])) {
+          const m = DATA.modules.find(x => x.id === modId);
+          const sk = m && m.skills.find(s => s.slug === slug);
+          if (sk && !seen.has("sk:" + sk.slug)) {
+            seen.add("sk:" + sk.slug);
+            skillHits.push({ ...sk, mod_id: m.id, mod_title: m.short_title || m.title });
+          }
+        }
+      }
+    }
+
+    // 2. Обычный поиск по названию/описанию/ID
+    for (const c of DATA.own_cards) {
+      if (c.lang === "ru" && !seen.has("own:" + c.id) && `${c.id} ${c.title} ${c.category}`.toLowerCase().includes(q)) {
+        seen.add("own:" + c.id);
+        ownHits.push(c);
+      }
+    }
     for (const m of DATA.modules) {
       for (const sk of m.skills) {
-        if (`${sk.slug} ${sk.title_ru} ${sk.desc_ru} ${m.title}`.toLowerCase().includes(q)) {
+        if (!seen.has("sk:" + sk.slug) && `${sk.slug} ${sk.title_ru} ${sk.desc_ru} ${m.title}`.toLowerCase().includes(q)) {
+          seen.add("sk:" + sk.slug);
           skillHits.push({ ...sk, mod_id: m.id, mod_title: m.short_title || m.title });
         }
       }

@@ -9,7 +9,8 @@
     "mit_skills": 108,
     "own_ru": 20,
     "own_en": 20,
-    "repos": 22
+    "repos": 22,
+    "intents": 12
   },
   "modules": [
     {
@@ -1305,6 +1306,585 @@
       "title": "AI Video Prompt Director",
       "category": "animation",
       "license": "own"
+    }
+  ],
+  "intents": [
+    {
+      "id": "roblox",
+      "label": "Roblox-видео и анимации",
+      "keywords": [
+        "роблокс",
+        "roblox",
+        "роблокс анимац",
+        "роблокс шортс",
+        "истории роблокс",
+        "робакс",
+        "roblox studio"
+      ],
+      "skill_refs": [
+        [
+          "02_script_hooks_retention",
+          "shorts-hook-retention-script"
+        ],
+        [
+          "04_visual_animation",
+          "faceless-youtube-storyboard"
+        ],
+        [
+          "04_visual_animation",
+          "ai-camera-motion-prompt-director"
+        ],
+        [
+          "05_editing_mp4",
+          "shorts-safezone-ass-caption-engine"
+        ],
+        [
+          "06_packaging_seo",
+          "thumbnail-concepts"
+        ]
+      ],
+      "own_refs": [
+        "RU-P008",
+        "RU-P012",
+        "RU-P015"
+      ]
+    },
+    {
+      "id": "2d_animation",
+      "label": "2D-анимация, мультики и стикмен",
+      "keywords": [
+        "2d",
+        "2д",
+        "анимац",
+        "мультик",
+        "мультфильм",
+        "стикмен",
+        "stickman",
+        "нарисовать мульт",
+        "cartoon",
+        "эксплейнер",
+        "человечек"
+      ],
+      "skill_refs": [
+        [
+          "04_visual_animation",
+          "stickman-video-director-faceless"
+        ],
+        [
+          "04_visual_animation",
+          "cartoonsmith"
+        ],
+        [
+          "04_visual_animation",
+          "code-motion"
+        ],
+        [
+          "04_visual_animation",
+          "image-generation"
+        ],
+        [
+          "02_script_hooks_retention",
+          "yt-script"
+        ]
+      ],
+      "own_refs": [
+        "RU-P001",
+        "RU-P002",
+        "RU-P004",
+        "RU-P013"
+      ]
+    },
+    {
+      "id": "3d_animation",
+      "label": "3D-анимация, Blender и ИИ-кино",
+      "keywords": [
+        "3d",
+        "3д",
+        "блендер",
+        "blender",
+        "синема",
+        "zack",
+        "сораб",
+        "sora",
+        "сора",
+        "клинг",
+        "kling",
+        "вео",
+        "veo",
+        "сиденс",
+        "seedance",
+        "runway",
+        "ранвей",
+        "кино",
+        "фильм",
+        "ии видео",
+        "нейросеть видео"
+      ],
+      "skill_refs": [
+        [
+          "04_visual_animation",
+          "shortfilm-prompt"
+        ],
+        [
+          "04_visual_animation",
+          "ai-camera-motion-prompt-director"
+        ],
+        [
+          "04_visual_animation",
+          "realistic-video-prompting"
+        ],
+        [
+          "05_editing_mp4",
+          "video-editing-skill"
+        ],
+        [
+          "06_packaging_seo",
+          "youtube-title-thumbnail-ctr-lab"
+        ]
+      ],
+      "own_refs": [
+        "RU-P006",
+        "RU-P003",
+        "RU-P013"
+      ]
+    },
+    {
+      "id": "claude_codex",
+      "label": "Claude Code, Codex, скиллы и ИИ-агенты",
+      "keywords": [
+        "клод",
+        "claude",
+        "кодекс",
+        "codex",
+        "скилл",
+        "скилы",
+        "skill",
+        "агент",
+        "agent",
+        "вайбкодинг",
+        "vibecoding",
+        "mcp",
+        "промпт",
+        "промт",
+        "автоматизац",
+        "n8n",
+        "н8н",
+        "чатгпт",
+        "chatgpt",
+        "гемини",
+        "gemini"
+      ],
+      "skill_refs": [
+        [
+          "12_automation_agents",
+          "ai-agent-builder"
+        ],
+        [
+          "12_automation_agents",
+          "prompt-engineer"
+        ],
+        [
+          "12_automation_agents",
+          "n8n-agents"
+        ],
+        [
+          "12_automation_agents",
+          "n8n-workflow-patterns"
+        ],
+        [
+          "02_script_hooks_retention",
+          "claude-youtube"
+        ]
+      ],
+      "own_refs": [
+        "RU-S001",
+        "RU-S004"
+      ]
+    },
+    {
+      "id": "monetization",
+      "label": "Монетизация, заработок и рост канала",
+      "keywords": [
+        "монет",
+        "заработок",
+        "доход",
+        "деньги",
+        "rpm",
+        "cpm",
+        "спонсор",
+        "реклам",
+        "подключ",
+        "американский ютуб",
+        "зарубежный ютуб",
+        "аудит",
+        "не набирает",
+        "нет просмотр",
+        "ниша",
+        "подниша",
+        "конкурент"
+      ],
+      "skill_refs": [
+        [
+          "01_niche_research",
+          "niche-finder"
+        ],
+        [
+          "01_niche_research",
+          "niche-validator"
+        ],
+        [
+          "01_niche_research",
+          "revenue-maxxing"
+        ],
+        [
+          "01_niche_research",
+          "audit-channel-risk"
+        ],
+        [
+          "07_channel_growth",
+          "sponsor-prospecting"
+        ]
+      ],
+      "own_refs": [
+        "RU-P005",
+        "RU-P015"
+      ]
+    },
+    {
+      "id": "faceless_doc",
+      "label": "Документалки и каналы без лица",
+      "keywords": [
+        "без лица",
+        "безлик",
+        "faceless",
+        "документал",
+        "истори",
+        "топ 5",
+        "топ-5",
+        "рассказ",
+        "факты",
+        "научпоп",
+        "криминал",
+        "тайны",
+        "катастроф"
+      ],
+      "skill_refs": [
+        [
+          "04_visual_animation",
+          "faceless-youtube-storyboard"
+        ],
+        [
+          "04_visual_animation",
+          "moneyprinterturbo-faceless-pipeline"
+        ],
+        [
+          "04_visual_animation",
+          "realistic-video-prompting"
+        ],
+        [
+          "02_script_hooks_retention",
+          "yt-script"
+        ],
+        [
+          "02_script_hooks_retention",
+          "yt-retention"
+        ]
+      ],
+      "own_refs": [
+        "RU-P005",
+        "RU-P007",
+        "RU-S001"
+      ]
+    },
+    {
+      "id": "shorts_reels",
+      "label": "YouTube Shorts, Reels, TikTok и нарезки",
+      "keywords": [
+        "шортс",
+        "шорт",
+        "шорц",
+        "shorts",
+        "рилс",
+        "reels",
+        "тикток",
+        "tiktok",
+        "нарезк",
+        "клип",
+        "вертикал",
+        "субтитр",
+        "караоке",
+        "капшен"
+      ],
+      "skill_refs": [
+        [
+          "02_script_hooks_retention",
+          "shorts-hook-retention-script"
+        ],
+        [
+          "02_script_hooks_retention",
+          "viral-youtube-shorts"
+        ],
+        [
+          "05_editing_mp4",
+          "shorts-safezone-ass-caption-engine"
+        ],
+        [
+          "05_editing_mp4",
+          "podcast-to-shorts-clip-selector"
+        ],
+        [
+          "06_packaging_seo",
+          "youtube-shorts-originality-firstframe-audit"
+        ]
+      ],
+      "own_refs": [
+        "RU-P008",
+        "RU-P011",
+        "RU-S002"
+      ]
+    },
+    {
+      "id": "hooks_scripts",
+      "label": "Сценарии, хуки и удержание",
+      "keywords": [
+        "сценари",
+        "хук",
+        "hook",
+        "удержан",
+        "досмотр",
+        "начало",
+        "первые 30",
+        "интриг",
+        "сюжет",
+        "текст видео",
+        "скрипт"
+      ],
+      "skill_refs": [
+        [
+          "02_script_hooks_retention",
+          "yt-script"
+        ],
+        [
+          "02_script_hooks_retention",
+          "yt-hook-scripter"
+        ],
+        [
+          "02_script_hooks_retention",
+          "yt-retention"
+        ],
+        [
+          "02_script_hooks_retention",
+          "viral-hooks"
+        ],
+        [
+          "02_script_hooks_retention",
+          "youtube-script-writer"
+        ]
+      ],
+      "own_refs": [
+        "RU-P005",
+        "RU-P008",
+        "RU-S001"
+      ]
+    },
+    {
+      "id": "voice_audio",
+      "label": "Озвучка, ИИ-голос, диктор и музыка",
+      "keywords": [
+        "озвучк",
+        "голос",
+        "диктор",
+        "elevenlabs",
+        "элевэн",
+        "tts",
+        "звук",
+        "музык",
+        "фон",
+        "suno",
+        "суно",
+        "udio",
+        "подкаст",
+        "lufs",
+        "громкост"
+      ],
+      "skill_refs": [
+        [
+          "03_voice_audio",
+          "elevenlabs-remotion-skill"
+        ],
+        [
+          "03_voice_audio",
+          "elevenlabs-voice-pacing-formatter"
+        ],
+        [
+          "03_voice_audio",
+          "ffmpeg-lufs-voiceover-mastering"
+        ],
+        [
+          "03_voice_audio",
+          "ffmpeg-bgm-auto-duck-loop"
+        ]
+      ],
+      "own_refs": [
+        "RU-P016",
+        "RU-P014",
+        "RU-P009",
+        "RU-P010",
+        "RU-S003"
+      ]
+    },
+    {
+      "id": "editing_mp4",
+      "label": "Автомонтаж в MP4 и FFmpeg",
+      "keywords": [
+        "монтаж",
+        "смонтир",
+        "ffmpeg",
+        "ффмпег",
+        "вырез",
+        "пауз",
+        "склеи",
+        "рендер",
+        "mp4",
+        "мп4",
+        "капкат",
+        "capcut",
+        "davinci",
+        "давинчи",
+        "премьер",
+        "ремоушен",
+        "remotion"
+      ],
+      "skill_refs": [
+        [
+          "05_editing_mp4",
+          "video-editing-skill"
+        ],
+        [
+          "05_editing_mp4",
+          "faster-whisper-karaoke-silence-cutter"
+        ],
+        [
+          "05_editing_mp4",
+          "edit-footage"
+        ],
+        [
+          "05_editing_mp4",
+          "one-to-ten-video-repurposing-engine"
+        ],
+        [
+          "05_editing_mp4",
+          "snipshorts"
+        ]
+      ],
+      "own_refs": [
+        "RU-S002",
+        "RU-S004"
+      ]
+    },
+    {
+      "id": "thumbnails_seo",
+      "label": "Превью, обложки, заголовки и SEO",
+      "keywords": [
+        "превью",
+        "обложк",
+        "значок",
+        "ctr",
+        "цтр",
+        "заголов",
+        "назван",
+        "теги",
+        "описан",
+        "сео",
+        "seo",
+        "главы",
+        "таймкод",
+        "миджорни",
+        "midjourney",
+        "flux",
+        "флакс",
+        "картинк",
+        "изображен"
+      ],
+      "skill_refs": [
+        [
+          "06_packaging_seo",
+          "thumbnail-concepts"
+        ],
+        [
+          "06_packaging_seo",
+          "title-formulas"
+        ],
+        [
+          "06_packaging_seo",
+          "yt-title-optimizer"
+        ],
+        [
+          "06_packaging_seo",
+          "yt-seo"
+        ],
+        [
+          "06_packaging_seo",
+          "youtube-title-thumbnail-ctr-lab"
+        ]
+      ],
+      "own_refs": [
+        "RU-P012",
+        "RU-P015",
+        "RU-P013"
+      ]
+    },
+    {
+      "id": "business_docs",
+      "label": "Бизнес: договоры, финмодели, ТЗ и продажи",
+      "keywords": [
+        "бизнес",
+        "договор",
+        "юрист",
+        "контракт",
+        "финмодел",
+        "финанс",
+        "таблиц",
+        "excel",
+        "эксел",
+        "презентац",
+        "слайд",
+        "продаж",
+        "лид",
+        "кп",
+        "коммерч",
+        "письм",
+        "маркетинг",
+        "лендинг",
+        "сайт",
+        "копирайт",
+        "тз",
+        "prd",
+        "техническ"
+      ],
+      "skill_refs": [
+        [
+          "08_marketing_copy",
+          "copywriting"
+        ],
+        [
+          "09_sales_outreach",
+          "sales-proposal"
+        ],
+        [
+          "10_prd_specs",
+          "technical-spec-template"
+        ],
+        [
+          "11_finance_legal_office",
+          "financial-modeling"
+        ],
+        [
+          "11_finance_legal_office",
+          "claude-legal-cuad"
+        ]
+      ],
+      "own_refs": []
     }
   ]
 }
