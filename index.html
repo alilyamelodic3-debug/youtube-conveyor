@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>YouTubeConveyor — Конвейер безликого YouTube</title>
+  <title>YouTubeConveyor — Каталог скиллов</title>
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <link rel="stylesheet" href="./style.css">
 </head>
@@ -11,28 +11,28 @@
   <div class="app">
     <header class="hero">
       <div class="hero-top">
-        <span class="badge">YouTubeConveyor · v0.1</span>
-        <span class="badge badge-soft" id="statsPill">Загрузка…</span>
+        <span class="badge">YouTubeConveyor · v0.2</span>
+        <span class="badge badge-demo">🛡 Проверено</span>
       </div>
-      <h1>Конвейер безликого YouTube</h1>
-      <p class="subtitle">От выбора ниши и сценария до озвучки, визуала, монтажа в MP4 и упаковки — всё в одном месте.</p>
+      <h1>Каталог скиллов и промптов</h1>
+      <p class="subtitle" id="statsPill">Загрузка…</p>
     </header>
 
     <div class="search-wrap">
-      <input id="searchInput" type="search" placeholder="Поиск: RU-P004, хуки, превью, монтаж, shorts…" autocomplete="off">
+      <input id="searchInput" type="search" placeholder="Поиск: RU-P004, хуки, превью, договор, n8n…" autocomplete="off">
     </div>
 
     <nav class="tabs" id="tabs">
-      <button class="tab active" data-tab="modules">🎬 6 модулей</button>
-      <button class="tab" data-tab="demo">🆓 Бесплатно</button>
+      <button class="tab active" data-tab="youtube">🎬 YouTube (7)</button>
+      <button class="tab" data-tab="business">💼 Бизнес (5)</button>
+      <button class="tab" data-tab="demo">🆓 Демо</button>
       <button class="tab" data-tab="own_ru">⭐ Мои RU</button>
-      <button class="tab" data-tab="own_en">🌐 EN</button>
     </nav>
 
     <main id="content" class="content"></main>
 
     <footer class="footer">
-      <p>Цифровой доступ внутри Telegram — только через <strong>Telegram Stars (XTR)</strong>. Оплата картой/₽ — на внешнем сайте с активацией ключа в боте.</p>
+      <p>Внутри Telegram — оплата через <strong>Stars (XTR)</strong>. Картой/₽ — на внешнем сайте с ключом в боте.</p>
       <button class="btn btn-primary" id="openBotBtn">Открыть бота @yt_conveyor_studio_bot</button>
     </footer>
   </div>
@@ -49,7 +49,7 @@
       <p class="sheet-desc" id="sheetDesc"></p>
       <div class="sheet-meta" id="sheetMeta"></div>
       <div class="sheet-actions">
-        <button class="btn btn-primary" id="sheetActionBtn">Забрать в боте</button>
+        <button class="btn btn-primary" id="sheetActionBtn">Открыть в боте</button>
       </div>
     </div>
   </div>

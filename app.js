@@ -5,9 +5,10 @@ if (tg) {
 }
 
 let DATA = null;
-let currentTab = "modules";
+let currentTab = "youtube";
 let searchQuery = "";
 let selectedItem = null;
+const openFolders = new Set();
 
 const elStats = document.getElementById("statsPill");
 const elContent = document.getElementById("content");
@@ -20,11 +21,12 @@ function escapeHtml(s) {
   }[c]));
 }
 
-function openBotDeepLink(text) {
+function openBotDeepLink(startParam) {
   const user = (DATA && DATA.bot_username) || "yt_conveyor_studio_bot";
-  const url = `https://t.me/${user}${text ? `?start=${encodeURIComponent(text)}` : ""}`;
+  const url = `https://t.me/${user}${startParam ? `?start=${encodeURIComponent(startParam)}` : ""}`;
   if (tg && tg.openTelegramLink) {
     tg.openTelegramLink(url);
+    if (startParam) setTimeout(() => { if (tg.close) tg.close(); }, 120);
   } else {
     window.open(url, "_blank", "noopener");
   }
@@ -43,13 +45,16 @@ function openSheet(item) {
     badge.textContent = item.demo ? "🆓 Бесплатное демо" : "🔒 Полный доступ";
     title.textContent = item.title_ru;
     desc.textContent = item.desc_ru;
-    meta.innerHTML = `<strong>ID:</strong> <code>${escapeHtml(item.slug)}</code><br><strong>Лицензия:</strong> ${escapeHtml(item.license)}<br><strong>Источник:</strong> ${escapeHtml(item.source_repo)}<br><br><em>Внутри файла оригинальный SKILL.md — загрузи его в Claude / ChatGPT / Codex / Antigravity и пиши тему на русском.</em>`;
-    btn.textContent = item.demo ? "Получить бесплатно в боте" : "Открыть в боте (Stars / ключ)";
+    meta.innerHTML =
+      `<strong>ID:</strong> <code>${escapeHtml(item.slug)}</code> · <strong>Лицензия:</strong> ${escapeHtml(item.license)}<br>` +
+      `<strong>Источник:</strong> ${escapeHtml(item.source_repo)}<br>` +
+      `<em>В боте сразу придёт файл с русской шапкой и инструкцией запуска.</em>`;
+    btn.textContent = item.demo ? "Забрать бесплатно в боте" : "Открыть в боте (Stars / ключ)";
   } else {
     badge.className = "badge badge-own";
-    badge.textContent = `⭐ Авторская карточка (${item.lang.toUpperCase()})`;
+    badge.textContent = "⭐ Авторская карточка (RU · есть EN)";
     title.textContent = `${item.id} · ${item.title}`;
-    desc.textContent = "Готовая авторская карточка с описанием, переменными, промптом и советами.";
+    desc.textContent = "Готовая авторская карточка с описанием, переменными в [СКОБКАХ], промптом и советами.";
     meta.innerHTML = `<strong>Категория:</strong> ${escapeHtml(item.category)}<br><strong>Лицензия:</strong> own (собственная разработка)`;
     btn.textContent = `Забрать ${item.id} в боте`;
   }
@@ -62,18 +67,64 @@ function closeSheet() {
   selectedItem = null;
 }
 
-function renderCard(htmlTitle, htmlDesc, badgeHtml, onClickPayload) {
+function renderCard(titleText, descText, badgeHtml, payload) {
   const card = document.createElement("div");
   card.className = "card";
   card.innerHTML = `
-    <div>
-      <p class="card-title">${escapeHtml(htmlTitle)}</p>
-      <p class="card-desc">${escapeHtml(htmlDesc)}</p>
+    <div style="min-width:0">
+      <p class="card-title">${escapeHtml(titleText)}</p>
+      <p class="card-desc">${escapeHtml(descText)}</p>
     </div>
     <div class="card-right">${badgeHtml}</div>
   `;
-  card.addEventListener("click", () => openSheet(onClickPayload));
+  card.addEventListener("click", () => openSheet(payload));
   return card;
+}
+
+function renderFolder(mod) {
+  const folder = document.createElement("div");
+  const isOpen = openFolders.has(mod.id);
+  folder.className = `folder${isOpen ? " open" : ""}`;
+
+  const head = document.createElement("button");
+  head.type = "button";
+  head.className = "folder-head";
+  head.innerHTML = `
+    <div class="folder-left">
+      <div class="folder-title">📁 ${escapeHtml(mod.short_title || mod.title)}</div>
+      <div class="folder-sub">${escapeHtml(mod.description)}</div>
+    </div>
+    <div class="folder-right">
+      <span class="badge badge-soft">${mod.skills.length}</span>
+      <span class="chevron">▸</span>
+    </div>
+  `;
+  head.addEventListener("click", () => {
+    if (openFolders.has(mod.id)) {
+      openFolders.delete(mod.id);
+      folder.classList.remove("open");
+    } else {
+      openFolders.add(mod.id);
+      folder.classList.add("open");
+    }
+  });
+
+  const body = document.createElement("div");
+  body.className = "folder-body";
+  for (const sk of mod.skills) {
+    body.appendChild(
+      renderCard(
+        sk.title_ru,
+        sk.desc_ru,
+        sk.demo ? `<span class="badge badge-demo">Демо</span>` : `<span class="badge badge-soft">🔒</span>`,
+        { ...sk, kind: "mit_skill", mod_id: mod.id }
+      )
+    );
+  }
+
+  folder.appendChild(head);
+  folder.appendChild(body);
+  return folder;
 }
 
 function render() {
@@ -83,13 +134,13 @@ function render() {
 
   if (q) {
     const ownHits = DATA.own_cards.filter(c =>
-      `${c.id} ${c.title} ${c.category}`.toLowerCase().includes(q)
+      c.lang === "ru" && `${c.id} ${c.title} ${c.category}`.toLowerCase().includes(q)
     );
     const skillHits = [];
     for (const m of DATA.modules) {
       for (const sk of m.skills) {
         if (`${sk.slug} ${sk.title_ru} ${sk.desc_ru} ${m.title}`.toLowerCase().includes(q)) {
-          skillHits.push({ ...sk, mod_id: m.id, mod_title: m.short_title });
+          skillHits.push({ ...sk, mod_id: m.id, mod_title: m.short_title || m.title });
         }
       }
     }
@@ -100,33 +151,19 @@ function render() {
     const grid = document.createElement("div");
     grid.className = "grid";
     for (const c of ownHits) {
-      grid.appendChild(renderCard(`${c.id} · ${c.title}`, `Категория: ${c.category}`, `<span class="badge badge-own">${c.lang.toUpperCase()}</span>`, { ...c, kind: "own_card" }));
+      grid.appendChild(renderCard(`${c.id} · ${c.title}`, `Категория: ${c.category} · есть EN`, `<span class="badge badge-own">RU</span>`, { ...c, kind: "own_card" }));
     }
-    for (const sk of skillHits) {
+    for (const sk of skillHits.slice(0, 20)) {
       grid.appendChild(renderCard(sk.title_ru, `${sk.mod_title} — ${sk.desc_ru}`, sk.demo ? `<span class="badge badge-demo">🆓</span>` : `<span class="badge badge-soft">🔒</span>`, { ...sk, kind: "mit_skill" }));
     }
     elContent.appendChild(grid);
     return;
   }
 
-  if (currentTab === "modules") {
-    for (const m of DATA.modules) {
-      const block = document.createElement("section");
-      block.className = "module-block";
-      block.innerHTML = `
-        <div class="module-head">
-          <h2>${escapeHtml(m.short_title)}</h2>
-          <span class="badge badge-soft">${m.skills.length}</span>
-        </div>
-        <p class="module-desc">${escapeHtml(m.description)}</p>
-      `;
-      const grid = document.createElement("div");
-      grid.className = "grid";
-      for (const sk of m.skills) {
-        grid.appendChild(renderCard(sk.title_ru, sk.desc_ru, sk.demo ? `<span class="badge badge-demo">Демо</span>` : `<span class="badge badge-soft">🔒</span>`, { ...sk, kind: "mit_skill", mod_id: m.id }));
-      }
-      block.appendChild(grid);
-      elContent.appendChild(block);
+  if (currentTab === "youtube" || currentTab === "business") {
+    const mods = DATA.modules.filter(m => (m.section || "youtube") === currentTab);
+    for (const m of mods) {
+      elContent.appendChild(renderFolder(m));
     }
     return;
   }
@@ -136,18 +173,18 @@ function render() {
     grid.className = "grid";
     for (const m of DATA.modules) {
       for (const sk of m.skills.filter(s => s.demo)) {
-        grid.appendChild(renderCard(sk.title_ru, `${m.short_title} — ${sk.desc_ru}`, `<span class="badge badge-demo">🆓</span>`, { ...sk, kind: "mit_skill", mod_id: m.id }));
+        grid.appendChild(renderCard(sk.title_ru, `${m.short_title || m.title} — ${sk.desc_ru}`, `<span class="badge badge-demo">🆓</span>`, { ...sk, kind: "mit_skill", mod_id: m.id }));
       }
     }
     elContent.appendChild(grid);
     return;
   }
 
-  const lang = currentTab === "own_ru" ? "ru" : "en";
+  // Мои авторские карточки RU (без дублей EN)
   const grid = document.createElement("div");
   grid.className = "grid";
-  for (const c of DATA.own_cards.filter(x => x.lang === lang)) {
-    grid.appendChild(renderCard(`${c.id} · ${c.title}`, `Категория: ${c.category}`, `<span class="badge badge-own">Own</span>`, { ...c, kind: "own_card" }));
+  for (const c of DATA.own_cards.filter(x => x.lang === "ru")) {
+    grid.appendChild(renderCard(`${c.id} · ${c.title}`, `Категория: ${c.category} · есть EN-версия`, `<span class="badge badge-own">Own</span>`, { ...c, kind: "own_card" }));
   }
   elContent.appendChild(grid);
 }
@@ -174,20 +211,11 @@ document.getElementById("openBotBtn").addEventListener("click", () => openBotDee
 
 document.getElementById("sheetActionBtn").addEventListener("click", () => {
   if (!selectedItem) return;
-  // Menu Button в Telegram не поддерживает tg.sendData — используем надёжный deep-link ?start=...
-  const user = (DATA && DATA.bot_username) || "yt_conveyor_studio_bot";
   const payload = selectedItem.kind === "own_card"
     ? `own__${selectedItem.id}`
     : `s__${selectedItem.slug}`;
-  // Ограничение Telegram start-параметра: до 64 символов (a-z, A-Z, 0-9, _, -)
   const safeParam = payload.replace(/[^a-zA-Z0-9_-]/g, "_").slice(0, 64);
-  const url = `https://t.me/${user}?start=${safeParam}`;
-  if (tg && tg.openTelegramLink) {
-    tg.openTelegramLink(url);
-    setTimeout(() => { if (tg.close) tg.close(); }, 120);
-  } else {
-    window.open(url, "_blank", "noopener");
-  }
+  openBotDeepLink(safeParam);
   closeSheet();
 });
 
@@ -196,7 +224,7 @@ fetch("./data.json")
   .then(json => {
     DATA = json;
     const s = json.stats;
-    elStats.textContent = `${s.modules} модулей · ${s.mit_skills} скиллов · ${s.own_ru + s.own_en} карточек`;
+    elStats.textContent = `${s.modules} модулей · ${s.mit_skills} скиллов · ${s.own_ru} RU-карточек (с EN)`;
     render();
   })
   .catch(() => {
