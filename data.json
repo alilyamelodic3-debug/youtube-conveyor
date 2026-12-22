@@ -1,19 +1,23 @@
 {
   "project": "YouTubeConveyor",
   "bot_username": "yt_conveyor_studio_bot",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "stats": {
-    "modules": 6,
-    "mit_skills": 56,
+    "modules": 12,
+    "yt_modules": 7,
+    "biz_modules": 5,
+    "mit_skills": 108,
     "own_ru": 20,
-    "own_en": 20
+    "own_en": 20,
+    "repos": 22
   },
   "modules": [
     {
       "id": "01_niche_research",
-      "title": "01. Ниша, тренды и анализ конкурентов",
+      "section": "youtube",
+      "title": "01. Ниша, тренды и конкуренты",
       "short_title": "01. Ниша и конкуренты",
-      "description": "Поиск и валидация ниши, анализ конкурентов, майнинг комментариев, тренды, оценка рисков и монетизации канала.",
+      "description": "Поиск и валидация ниши, анализ конкурентов, майнинг комментариев, тренды и оценка рисков канала.",
       "skills": [
         {
           "slug": "niche-finder",
@@ -99,9 +103,10 @@
     },
     {
       "id": "02_script_hooks_retention",
-      "title": "02. Сценарии, хуки и удержание зрителей",
-      "short_title": "02. Сценарии, хуки и удержание",
-      "description": "Написание сценариев под любой формат (документалка, стикмен, топ-5, истории, Shorts), хуки, петли внимания и аудит удержания.",
+      "section": "youtube",
+      "title": "02. Сценарии, хуки и удержание",
+      "short_title": "02. Сценарии и хуки",
+      "description": "Сценарии под любой формат (документалка, стикмен, топ-5, истории, Shorts), хуки и аудит удержания.",
       "skills": [
         {
           "slug": "yt-script",
@@ -203,9 +208,10 @@
     },
     {
       "id": "03_voice_audio",
-      "title": "03. Озвучка, голос и мастеринг звука",
+      "section": "youtube",
+      "title": "03. Озвучка, голос и звук",
       "short_title": "03. Озвучка и звук",
-      "description": "Подготовка текста под ИИ-диктора, паузы и эмоции, ElevenLabs-пайплайн, фоновая музыка с auto-ducking и мастеринг -14 LUFS.",
+      "description": "Подготовка текста под ИИ-диктора, паузы и эмоции, ElevenLabs-пайплайн, музыка и мастеринг -14 LUFS.",
       "skills": [
         {
           "slug": "elevenlabs-remotion-skill",
@@ -243,9 +249,10 @@
     },
     {
       "id": "04_visual_animation",
-      "title": "04. Визуал, анимация и ИИ-видео (под любой стиль)",
+      "section": "youtube",
+      "title": "04. Визуал, анимация и ИИ-видео",
       "short_title": "04. Визуал и ИИ-видео",
-      "description": "Раскадровка безликих видео, стикмен, 2D-мультики, документальный стиль, Sora/Kling/Veo/Seedance, Midjourney/Flux, code-motion.",
+      "description": "Раскадровка безликих видео, стикмен, 2D-мультики, Sora/Kling/Veo/Seedance, Midjourney/Flux, code-motion.",
       "skills": [
         {
           "slug": "faceless-youtube-storyboard",
@@ -331,9 +338,10 @@
     },
     {
       "id": "05_editing_mp4",
-      "title": "05. Автомонтаж до готового MP4 и нарезка Shorts",
-      "short_title": "05. Автомонтаж в MP4 и Shorts",
-      "description": "Черновой монтаж через FFmpeg, вырезка пауз, субтитры в safe-zone, нарезка подкаста/длинного ролика в Shorts, проверка качества.",
+      "section": "youtube",
+      "title": "05. Автомонтаж в MP4 и Shorts",
+      "short_title": "05. Монтаж в MP4",
+      "description": "Черновой монтаж через FFmpeg, вырезка пауз, субтитры в safe-zone, нарезка подкаста в Shorts.",
       "skills": [
         {
           "slug": "video-editing-skill",
@@ -403,9 +411,10 @@
     },
     {
       "id": "06_packaging_seo",
-      "title": "06. Превью, заголовки, SEO и проверка перед публикацией",
-      "short_title": "06. Превью, заголовки и SEO",
-      "description": "Формулы кликабельных названий, концепты превью, CTR-аудит, SEO-описание, главы, упаковка и чек-лист Shorts.",
+      "section": "youtube",
+      "title": "06. Превью, заголовки и SEO",
+      "short_title": "06. Превью и SEO",
+      "description": "Формулы кликабельных названий, концепты превью, CTR-аудит, SEO-описание, главы и чек-лист Shorts.",
       "skills": [
         {
           "slug": "thumbnail-concepts",
@@ -504,11 +513,482 @@
           "demo": false
         }
       ]
+    },
+    {
+      "id": "07_channel_growth",
+      "section": "youtube",
+      "title": "07. Аналитика, спонсоры и рост",
+      "short_title": "07. Рост и спонсоры",
+      "description": "Глубокий анализ аудитории, оптимизация канала, поиск спонсоров, контент-планирование и переупаковка.",
+      "skills": [
+        {
+          "slug": "yt-audience-insights",
+          "title_ru": "Анализ аудитории канала",
+          "desc_ru": "Выявляет интересы, боли и портрет зрителей для точного выбора тем.",
+          "license": "MIT",
+          "source_repo": "https://github.com/sergebulaev/youtube-skills",
+          "demo": true
+        },
+        {
+          "slug": "yt-channel-optimizer",
+          "title_ru": "Оптимизация профиля канала",
+          "desc_ru": "Улучшает шапку, описание, плейлисты и позиционирование канала.",
+          "license": "MIT",
+          "source_repo": "https://github.com/sergebulaev/youtube-skills",
+          "demo": false
+        },
+        {
+          "slug": "yt-community-post-writer",
+          "title_ru": "Посты для вкладки Сообщество",
+          "desc_ru": "Пишет опросы и вовлекающие посты для прогрева аудитории YouTube.",
+          "license": "MIT",
+          "source_repo": "https://github.com/sergebulaev/youtube-skills",
+          "demo": false
+        },
+        {
+          "slug": "yt-content-planner",
+          "title_ru": "Планировщик выпусков",
+          "desc_ru": "Составляет календарь публикаций с балансом форматов и рубрик.",
+          "license": "MIT",
+          "source_repo": "https://github.com/sergebulaev/youtube-skills",
+          "demo": false
+        },
+        {
+          "slug": "yt-repurposer",
+          "title_ru": "Переупаковка ролика под соцсети",
+          "desc_ru": "Превращает одно YouTube-видео в серию постов, тредов и коротких нарезок.",
+          "license": "MIT",
+          "source_repo": "https://github.com/sergebulaev/youtube-skills",
+          "demo": false
+        },
+        {
+          "slug": "niche-watchlist",
+          "title_ru": "Наблюдение за нишами",
+          "desc_ru": "Помогает отслеживать растущие каналы и свежие выбросы просмотров.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "sponsor-prospecting",
+          "title_ru": "Поиск спонсоров для канала",
+          "desc_ru": "Подбирает рекламодателей и подходы для прямых интеграций.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "creator-prospecting",
+          "title_ru": "Поиск авторов для коллабораций",
+          "desc_ru": "Находит похожие каналы для совместных роликов и обмена аудиторией.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "roast-channel",
+          "title_ru": "Жёсткий разбор канала",
+          "desc_ru": "Прямо указывает на слабые места упаковки, тем и удержания без воды.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TubeLabHQ/youtube-research-skills",
+          "demo": false
+        },
+        {
+          "slug": "podcast-summary",
+          "title_ru": "Саммари и тезисы подкаста",
+          "desc_ru": "Выжимает ключевые мысли, цитаты и тайм-коды из длинного выпуска.",
+          "license": "MIT",
+          "source_repo": "https://github.com/TheNoumanDev/zero-dollar-studio",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "08_marketing_copy",
+      "section": "business",
+      "title": "08. Маркетинг, копирайтинг и воронки",
+      "short_title": "08. Маркетинг и тексты",
+      "description": "Продающие тексты, конверсия (CRO), контент-стратегия, email-воронки, реклама и SEO под нейросети.",
+      "skills": [
+        {
+          "slug": "copywriting",
+          "title_ru": "Продающий копирайтинг",
+          "desc_ru": "Пишет тексты для лендингов, офферов и страниц продаж с акцентом на пользу.",
+          "license": "MIT",
+          "source_repo": "https://github.com/coreyhaines31/marketingskills",
+          "demo": true
+        },
+        {
+          "slug": "cro",
+          "title_ru": "Повышение конверсии (CRO)",
+          "desc_ru": "Находит точки потери заявок на странице и предлагает конкретные правки.",
+          "license": "MIT",
+          "source_repo": "https://github.com/coreyhaines31/marketingskills",
+          "demo": false
+        },
+        {
+          "slug": "content-strategy",
+          "title_ru": "Контент-стратегия бренда",
+          "desc_ru": "Выстраивает систему рубрик и тем под привлечение целевых клиентов.",
+          "license": "MIT",
+          "source_repo": "https://github.com/coreyhaines31/marketingskills",
+          "demo": false
+        },
+        {
+          "slug": "cold-email",
+          "title_ru": "Холодные письма и рассылки",
+          "desc_ru": "Создаёт короткие персональные цепочки писем для B2B и партнёрств.",
+          "license": "MIT",
+          "source_repo": "https://github.com/coreyhaines31/marketingskills",
+          "demo": false
+        },
+        {
+          "slug": "competitors",
+          "title_ru": "Страницы сравнения с конкурентами",
+          "desc_ru": "Помогает честно и выгодно отстроиться от конкурентов в контенте и на сайте.",
+          "license": "MIT",
+          "source_repo": "https://github.com/coreyhaines31/marketingskills",
+          "demo": false
+        },
+        {
+          "slug": "emails",
+          "title_ru": "Email-воронки и прогрев",
+          "desc_ru": "Собирает серии писем: приветствие, прогрев, допродажа и возврат клиентов.",
+          "license": "MIT",
+          "source_repo": "https://github.com/coreyhaines31/marketingskills",
+          "demo": false
+        },
+        {
+          "slug": "ad-creative",
+          "title_ru": "Рекламные креативы и тексты",
+          "desc_ru": "Генерирует заголовки, тексты и углы подачи для рекламных кампаний.",
+          "license": "MIT",
+          "source_repo": "https://github.com/coreyhaines31/marketingskills",
+          "demo": false
+        },
+        {
+          "slug": "analytics",
+          "title_ru": "Аналитика маркетинга",
+          "desc_ru": "Помогает настроить и читать метрики трафика, воронки и конверсий.",
+          "license": "MIT",
+          "source_repo": "https://github.com/coreyhaines31/marketingskills",
+          "demo": false
+        },
+        {
+          "slug": "ai-seo",
+          "title_ru": "SEO под нейросети и поиск",
+          "desc_ru": "Оптимизирует контент так, чтобы его находили и поиск, и ИИ-ответы.",
+          "license": "MIT",
+          "source_repo": "https://github.com/coreyhaines31/marketingskills",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "09_sales_outreach",
+      "section": "business",
+      "title": "09. Продажи, аутрич и КП",
+      "short_title": "09. Продажи и КП",
+      "description": "Портрет клиента (ICP), квалификация лидов, коммерческие предложения, возражения и холодный аутрич.",
+      "skills": [
+        {
+          "slug": "sales-icp",
+          "title_ru": "Портрет идеального клиента (ICP)",
+          "desc_ru": "Определяет, кому проще и выгоднее всего продавать ваш продукт.",
+          "license": "MIT",
+          "source_repo": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+          "demo": true
+        },
+        {
+          "slug": "sales-qualify",
+          "title_ru": "Квалификация лидов",
+          "desc_ru": "Отсеивает нецелевые заявки и фокусирует внимание на горячих клиентах.",
+          "license": "MIT",
+          "source_repo": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+          "demo": false
+        },
+        {
+          "slug": "sales-outreach",
+          "title_ru": "Холодный аутрич",
+          "desc_ru": "Пишет живые первые сообщения потенциальным клиентам без спам-шаблонов.",
+          "license": "MIT",
+          "source_repo": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+          "demo": false
+        },
+        {
+          "slug": "sales-objections",
+          "title_ru": "Отработка возражений",
+          "desc_ru": "Готовит сильные и честные ответы на «дорого», «подумаю» и «не сейчас».",
+          "license": "MIT",
+          "source_repo": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+          "demo": false
+        },
+        {
+          "slug": "sales-proposal",
+          "title_ru": "Коммерческое предложение (КП)",
+          "desc_ru": "Собирает структурное КП с ценностью, сроками и тарифами.",
+          "license": "MIT",
+          "source_repo": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+          "demo": false
+        },
+        {
+          "slug": "sales-followup",
+          "title_ru": "Дожимы и follow-up",
+          "desc_ru": "Пишет ненавязчивые повторные касания, которые возвращают клиента в диалог.",
+          "license": "MIT",
+          "source_repo": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+          "demo": false
+        },
+        {
+          "slug": "sales-research",
+          "title_ru": "Разведка клиента перед созвоном",
+          "desc_ru": "Собирает досье о компании и задачах до первого контакта.",
+          "license": "MIT",
+          "source_repo": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+          "demo": false
+        },
+        {
+          "slug": "sales-report",
+          "title_ru": "Отчёт по воронке продаж",
+          "desc_ru": "Структурирует конверсии, этапы сделок и узкие места продаж.",
+          "license": "MIT",
+          "source_repo": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "10_prd_specs",
+      "section": "business",
+      "title": "10. ТЗ, PRD и управление проектами",
+      "short_title": "10. ТЗ и проекты",
+      "description": "Технические задания, спецификации, user stories, архитектурные решения и анализ конкурентов.",
+      "skills": [
+        {
+          "slug": "technical-spec-template",
+          "title_ru": "Техническое задание (ТЗ)",
+          "desc_ru": "Превращает идею в чёткое ТЗ с архитектурой, этапами и критериями приёмки.",
+          "license": "MIT",
+          "source_repo": "https://github.com/mohitagw15856/pm-claude-skills",
+          "demo": true
+        },
+        {
+          "slug": "ai-feature-prd",
+          "title_ru": "PRD для ИИ-продуктов",
+          "desc_ru": "Описывает требования к фичам с ИИ, метриками качества и рисками.",
+          "license": "MIT",
+          "source_repo": "https://github.com/mohitagw15856/pm-claude-skills",
+          "demo": false
+        },
+        {
+          "slug": "architectural-specification",
+          "title_ru": "Архитектурная спецификация",
+          "desc_ru": "Фиксирует устройство системы, связи модулей и ограничения до разработки.",
+          "license": "MIT",
+          "source_repo": "https://github.com/mohitagw15856/pm-claude-skills",
+          "demo": false
+        },
+        {
+          "slug": "user-story-writer",
+          "title_ru": "User Stories и сценарии",
+          "desc_ru": "Формулирует пользовательские истории и критерии готовности задач.",
+          "license": "MIT",
+          "source_repo": "https://github.com/mohitagw15856/pm-claude-skills",
+          "demo": false
+        },
+        {
+          "slug": "competitive-analysis",
+          "title_ru": "Анализ конкурентов продукта",
+          "desc_ru": "Сравнивает сильные и слабые стороны решений на рынке.",
+          "license": "MIT",
+          "source_repo": "https://github.com/mohitagw15856/pm-claude-skills",
+          "demo": false
+        },
+        {
+          "slug": "architecture-decision-record",
+          "title_ru": "Журнал решений (ADR)",
+          "desc_ru": "Фиксирует, почему выбран именно этот стек или подход.",
+          "license": "MIT",
+          "source_repo": "https://github.com/mohitagw15856/pm-claude-skills",
+          "demo": false
+        },
+        {
+          "slug": "api-docs-writer",
+          "title_ru": "Документация API",
+          "desc_ru": "Оформляет понятные описания эндпоинтов, параметров и примеров.",
+          "license": "MIT",
+          "source_repo": "https://github.com/mohitagw15856/pm-claude-skills",
+          "demo": false
+        },
+        {
+          "slug": "feature-definition-spec",
+          "title_ru": "Описание новой функции",
+          "desc_ru": "Краткая спецификация фичи перед постановкой в работу команде.",
+          "license": "MIT",
+          "source_repo": "https://github.com/mohitagw15856/pm-claude-skills",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "11_finance_legal_office",
+      "section": "business",
+      "title": "11. Финмодели, офис и договоры",
+      "short_title": "11. Финансы и договоры",
+      "description": "Финансовые модели, P&L, счета, анализ договоров и рисков, презентации и автоматизация таблиц.",
+      "skills": [
+        {
+          "slug": "financial-modeling",
+          "title_ru": "Финансовая модель (P&L / юнит)",
+          "desc_ru": "Строит прогноз выручки, расходов, прибыли и точки безубыточности.",
+          "license": "MIT",
+          "source_repo": "https://github.com/claude-office-skills/skills",
+          "demo": true
+        },
+        {
+          "slug": "proposal-writer",
+          "title_ru": "Подготовка предложений и писем",
+          "desc_ru": "Помогает быстро оформить деловое предложение под задачу клиента.",
+          "license": "MIT",
+          "source_repo": "https://github.com/claude-office-skills/skills",
+          "demo": false
+        },
+        {
+          "slug": "contract-review",
+          "title_ru": "Проверка договоров",
+          "desc_ru": "Подсвечивает спорные пункты и риски в тексте договора.",
+          "license": "MIT",
+          "source_repo": "https://github.com/claude-office-skills/skills",
+          "demo": false
+        },
+        {
+          "slug": "claude-legal-cuad",
+          "title_ru": "Юридический разбор по 41 риску",
+          "desc_ru": "Анализирует договор с позиции вашей стороны (черновик, не заменяет юриста).",
+          "license": "MIT",
+          "source_repo": "https://github.com/evolsb/claude-legal-skill",
+          "demo": false
+        },
+        {
+          "slug": "excel-automation",
+          "title_ru": "Автоматизация Excel и таблиц",
+          "desc_ru": "Помогает с формулами, сводками, очисткой данных и отчётами.",
+          "license": "MIT",
+          "source_repo": "https://github.com/claude-office-skills/skills",
+          "demo": false
+        },
+        {
+          "slug": "ai-slides",
+          "title_ru": "Структура презентаций",
+          "desc_ru": "Собирает план слайдов, тезисы и визуальные идеи для питча.",
+          "license": "MIT",
+          "source_repo": "https://github.com/claude-office-skills/skills",
+          "demo": false
+        },
+        {
+          "slug": "invoice-generator",
+          "title_ru": "Шаблоны счетов и расчётов",
+          "desc_ru": "Помогает оформить структуру счёта и позиций к оплате.",
+          "license": "MIT",
+          "source_repo": "https://github.com/claude-office-skills/skills",
+          "demo": false
+        },
+        {
+          "slug": "contract-template",
+          "title_ru": "Черновик шаблона договора",
+          "desc_ru": "Готовит базовый каркас договора для дальнейшей проверки юристом.",
+          "license": "MIT",
+          "source_repo": "https://github.com/claude-office-skills/skills",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "id": "12_automation_agents",
+      "section": "business",
+      "title": "12. Автоматизация n8n и ИИ-агенты",
+      "short_title": "12. n8n и ИИ-агенты",
+      "description": "Сборка воркфлоу в n8n, ИИ-агенты, обработка ошибок, фактчекинг и редактура контента.",
+      "skills": [
+        {
+          "slug": "n8n-agents",
+          "title_ru": "ИИ-агенты в n8n",
+          "desc_ru": "Проектирует агентные цепочки внутри визуального конструктора n8n.",
+          "license": "MIT",
+          "source_repo": "https://github.com/czlonkowski/n8n-skills",
+          "demo": true
+        },
+        {
+          "slug": "n8n-workflow-patterns",
+          "title_ru": "Шаблоны автоматизаций n8n",
+          "desc_ru": "Готовые схемы связки сервисов, вебхуков и расписаний.",
+          "license": "MIT",
+          "source_repo": "https://github.com/czlonkowski/n8n-skills",
+          "demo": false
+        },
+        {
+          "slug": "n8n-node-configuration",
+          "title_ru": "Настройка узлов n8n",
+          "desc_ru": "Помогает безошибочно настроить параметры нод и соединений.",
+          "license": "MIT",
+          "source_repo": "https://github.com/czlonkowski/n8n-skills",
+          "demo": false
+        },
+        {
+          "slug": "n8n-expression-syntax",
+          "title_ru": "Формулы и выражения n8n",
+          "desc_ru": "Решает ошибки с переменными, JSON и преобразованием данных в n8n.",
+          "license": "MIT",
+          "source_repo": "https://github.com/czlonkowski/n8n-skills",
+          "demo": false
+        },
+        {
+          "slug": "n8n-error-handling",
+          "title_ru": "Обработка ошибок в n8n",
+          "desc_ru": "Строит надёжные повторы, уведомления и защиту от падений сценариев.",
+          "license": "MIT",
+          "source_repo": "https://github.com/czlonkowski/n8n-skills",
+          "demo": false
+        },
+        {
+          "slug": "ai-agent-builder",
+          "title_ru": "Конструктор ИИ-агентов",
+          "desc_ru": "Помогает спроектировать роль, инструменты и правила работы нового агента.",
+          "license": "MIT",
+          "source_repo": "https://github.com/claude-office-skills/skills",
+          "demo": false
+        },
+        {
+          "slug": "factcheck",
+          "title_ru": "Фактчекинг текстов",
+          "desc_ru": "Проверяет утверждения и цифры на логические пробелы и ошибки.",
+          "license": "MIT",
+          "source_repo": "https://github.com/analystacademy/claude-skills",
+          "demo": false
+        },
+        {
+          "slug": "hatchet-editor",
+          "title_ru": "Жёсткая редактура текста",
+          "desc_ru": "Убирает воду, штампы и длинные фразы, делая текст плотным и живым.",
+          "license": "MIT",
+          "source_repo": "https://github.com/analystacademy/claude-skills",
+          "demo": false
+        },
+        {
+          "slug": "prompt-engineer",
+          "title_ru": "Улучшение и сборка промптов",
+          "desc_ru": "Превращает сырой запрос в чёткий рабочий промпт со структурой.",
+          "license": "MIT",
+          "source_repo": "https://github.com/analystacademy/claude-skills",
+          "demo": false
+        }
+      ]
     }
   ],
   "own_cards": [
     {
       "id": "RU-P001",
+      "pair": "P001",
       "lang": "ru",
       "title": "Раскадровка анимации со стикменом",
       "category": "animation",
@@ -516,6 +996,7 @@
     },
     {
       "id": "RU-P002",
+      "pair": "P002",
       "lang": "ru",
       "title": "Бесшовная анимация персонажа в покое (Image-to-Video)",
       "category": "animation",
@@ -523,6 +1004,7 @@
     },
     {
       "id": "RU-P003",
+      "pair": "P003",
       "lang": "ru",
       "title": "ТЗ на моушн-анимацию появления логотипа",
       "category": "animation",
@@ -530,6 +1012,7 @@
     },
     {
       "id": "RU-P004",
+      "pair": "P004",
       "lang": "ru",
       "title": "Шот-лист аниме-боя + промты для видео",
       "category": "animation",
@@ -537,6 +1020,7 @@
     },
     {
       "id": "RU-P013",
+      "pair": "P013",
       "lang": "ru",
       "title": "Лист-референс персонажа для стабильного образа",
       "category": "image",
@@ -544,6 +1028,7 @@
     },
     {
       "id": "RU-P014",
+      "pair": "P014",
       "lang": "ru",
       "title": "Промт фоновой музыки для Suno / Udio",
       "category": "music",
@@ -551,6 +1036,7 @@
     },
     {
       "id": "RU-P009",
+      "pair": "P009",
       "lang": "ru",
       "title": "План выпуска интервью-подкаста",
       "category": "podcast",
@@ -558,6 +1044,7 @@
     },
     {
       "id": "RU-P010",
+      "pair": "P010",
       "lang": "ru",
       "title": "Сценарий подкаста на двух ведущих (для ИИ-голосов)",
       "category": "podcast",
@@ -565,6 +1052,7 @@
     },
     {
       "id": "RU-P011",
+      "pair": "P011",
       "lang": "ru",
       "title": "Поиск клипов для шортсов в подкасте",
       "category": "podcast",
@@ -572,6 +1060,7 @@
     },
     {
       "id": "RU-P015",
+      "pair": "P015",
       "lang": "ru",
       "title": "Пакет: заголовки, описание и теги для YouTube",
       "category": "seo",
@@ -579,6 +1068,7 @@
     },
     {
       "id": "RU-P008",
+      "pair": "P008",
       "lang": "ru",
       "title": "Шортс на 45 секунд с крючками удержания",
       "category": "shorts",
@@ -586,6 +1076,7 @@
     },
     {
       "id": "RU-P012",
+      "pair": "P012",
       "lang": "ru",
       "title": "Концепты кликабельных превью + промты для картинок",
       "category": "thumbnail",
@@ -593,6 +1084,7 @@
     },
     {
       "id": "RU-P005",
+      "pair": "P005",
       "lang": "ru",
       "title": "Сценарий документального ролика без лица",
       "category": "video",
@@ -600,6 +1092,7 @@
     },
     {
       "id": "RU-P006",
+      "pair": "P006",
       "lang": "ru",
       "title": "Генератор кинематографичных промтов для видео-нейросетей",
       "category": "video",
@@ -607,6 +1100,7 @@
     },
     {
       "id": "RU-P007",
+      "pair": "P007",
       "lang": "ru",
       "title": "Структура ролика «Топ-5»",
       "category": "video",
@@ -614,6 +1108,7 @@
     },
     {
       "id": "RU-P016",
+      "pair": "P016",
       "lang": "ru",
       "title": "Текст для озвучки с тегами эмоций для ИИ-голоса",
       "category": "voice",
@@ -621,6 +1116,7 @@
     },
     {
       "id": "RU-S001",
+      "pair": "S001",
       "lang": "ru",
       "title": "Сценарист YouTube-роликов",
       "category": "video",
@@ -628,6 +1124,7 @@
     },
     {
       "id": "RU-S002",
+      "pair": "S002",
       "lang": "ru",
       "title": "Фабрика шортсов",
       "category": "shorts",
@@ -635,6 +1132,7 @@
     },
     {
       "id": "RU-S003",
+      "pair": "S003",
       "lang": "ru",
       "title": "Продюсер подкастов",
       "category": "podcast",
@@ -642,6 +1140,7 @@
     },
     {
       "id": "RU-S004",
+      "pair": "S004",
       "lang": "ru",
       "title": "Режиссёр промтов для ИИ-видео",
       "category": "animation",
@@ -649,6 +1148,7 @@
     },
     {
       "id": "EN-P001",
+      "pair": "P001",
       "lang": "en",
       "title": "Stickman Explainer Animation Storyboard",
       "category": "animation",
@@ -656,6 +1156,7 @@
     },
     {
       "id": "EN-P002",
+      "pair": "P002",
       "lang": "en",
       "title": "Seamless Character Idle Loop (Image-to-Video)",
       "category": "animation",
@@ -663,6 +1164,7 @@
     },
     {
       "id": "EN-P003",
+      "pair": "P003",
       "lang": "en",
       "title": "Logo Reveal Motion Design Spec",
       "category": "animation",
@@ -670,6 +1172,7 @@
     },
     {
       "id": "EN-P004",
+      "pair": "P004",
       "lang": "en",
       "title": "Anime Action Sequence Shot List + Video Prompts",
       "category": "animation",
@@ -677,6 +1180,7 @@
     },
     {
       "id": "EN-P013",
+      "pair": "P013",
       "lang": "en",
       "title": "Consistent Character Reference Sheet",
       "category": "image",
@@ -684,6 +1188,7 @@
     },
     {
       "id": "EN-P014",
+      "pair": "P014",
       "lang": "en",
       "title": "Background Track Prompt for Suno / Udio",
       "category": "music",
@@ -691,6 +1196,7 @@
     },
     {
       "id": "EN-P009",
+      "pair": "P009",
       "lang": "en",
       "title": "Interview Podcast Episode Planner",
       "category": "podcast",
@@ -698,6 +1204,7 @@
     },
     {
       "id": "EN-P010",
+      "pair": "P010",
       "lang": "en",
       "title": "Two-Host Conversational Podcast Script (AI Voices)",
       "category": "podcast",
@@ -705,6 +1212,7 @@
     },
     {
       "id": "EN-P011",
+      "pair": "P011",
       "lang": "en",
       "title": "Podcast-to-Shorts Clip Finder",
       "category": "podcast",
@@ -712,6 +1220,7 @@
     },
     {
       "id": "EN-P015",
+      "pair": "P015",
       "lang": "en",
       "title": "YouTube Title, Description & Tags Pack",
       "category": "seo",
@@ -719,6 +1228,7 @@
     },
     {
       "id": "EN-P008",
+      "pair": "P008",
       "lang": "en",
       "title": "45-Second Short with Retention Hooks",
       "category": "shorts",
@@ -726,6 +1236,7 @@
     },
     {
       "id": "EN-P012",
+      "pair": "P012",
       "lang": "en",
       "title": "High-CTR Thumbnail Concepts + Image Prompts",
       "category": "thumbnail",
@@ -733,6 +1244,7 @@
     },
     {
       "id": "EN-P005",
+      "pair": "P005",
       "lang": "en",
       "title": "Faceless YouTube Documentary Script",
       "category": "video",
@@ -740,6 +1252,7 @@
     },
     {
       "id": "EN-P006",
+      "pair": "P006",
       "lang": "en",
       "title": "Cinematic B-Roll Prompt Generator for Text-to-Video",
       "category": "video",
@@ -747,6 +1260,7 @@
     },
     {
       "id": "EN-P007",
+      "pair": "P007",
       "lang": "en",
       "title": "Top-5 Countdown Video Blueprint",
       "category": "video",
@@ -754,6 +1268,7 @@
     },
     {
       "id": "EN-P016",
+      "pair": "P016",
       "lang": "en",
       "title": "Voiceover Script with Emotion Tags for AI Voice",
       "category": "voice",
@@ -761,6 +1276,7 @@
     },
     {
       "id": "EN-S001",
+      "pair": "S001",
       "lang": "en",
       "title": "YouTube Video Scripter",
       "category": "video",
@@ -768,6 +1284,7 @@
     },
     {
       "id": "EN-S002",
+      "pair": "S002",
       "lang": "en",
       "title": "Shorts Factory",
       "category": "shorts",
@@ -775,6 +1292,7 @@
     },
     {
       "id": "EN-S003",
+      "pair": "S003",
       "lang": "en",
       "title": "Podcast Producer",
       "category": "podcast",
@@ -782,6 +1300,7 @@
     },
     {
       "id": "EN-S004",
+      "pair": "S004",
       "lang": "en",
       "title": "AI Video Prompt Director",
       "category": "animation",

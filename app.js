@@ -174,14 +174,19 @@ document.getElementById("openBotBtn").addEventListener("click", () => openBotDee
 
 document.getElementById("sheetActionBtn").addEventListener("click", () => {
   if (!selectedItem) return;
-  if (tg && tg.sendData) {
-    tg.sendData(JSON.stringify({
-      action: selectedItem.kind === "own_card" ? "get_own" : "get_skill",
-      id: selectedItem.id || selectedItem.slug,
-      mod_id: selectedItem.mod_id || "",
-    }));
+  // Menu Button в Telegram не поддерживает tg.sendData — используем надёжный deep-link ?start=...
+  const user = (DATA && DATA.bot_username) || "yt_conveyor_studio_bot";
+  const payload = selectedItem.kind === "own_card"
+    ? `own__${selectedItem.id}`
+    : `s__${selectedItem.slug}`;
+  // Ограничение Telegram start-параметра: до 64 символов (a-z, A-Z, 0-9, _, -)
+  const safeParam = payload.replace(/[^a-zA-Z0-9_-]/g, "_").slice(0, 64);
+  const url = `https://t.me/${user}?start=${safeParam}`;
+  if (tg && tg.openTelegramLink) {
+    tg.openTelegramLink(url);
+    setTimeout(() => { if (tg.close) tg.close(); }, 120);
   } else {
-    openBotDeepLink("");
+    window.open(url, "_blank", "noopener");
   }
   closeSheet();
 });
