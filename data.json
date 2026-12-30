@@ -3,13 +3,13 @@
   "bot_username": "yt_conveyor_studio_bot",
   "version": "0.2.0",
   "stats": {
-    "modules": 12,
-    "yt_modules": 7,
+    "modules": 13,
+    "yt_modules": 8,
     "biz_modules": 5,
-    "mit_skills": 108,
+    "mit_skills": 120,
     "own_ru": 20,
     "own_en": 20,
-    "repos": 22,
+    "repos": 25,
     "intents": 12
   },
   "modules": [
@@ -984,6 +984,111 @@
           "demo": false
         }
       ]
+    },
+    {
+      "id": "13_roblox_blender_3d",
+      "section": "youtube",
+      "title": "13. Roblox Studio и 3D-анимация (Blender)",
+      "short_title": "13. Roblox и Blender 3D",
+      "description": "Настоящие профильные скиллы для Roblox Studio, 3D-моделей, анимации, камеры и стилизации в Blender.",
+      "skills": [
+        {
+          "slug": "blender-creature-roblox",
+          "title_ru": "Roblox: 3D-персонаж в Blender → FBX",
+          "desc_ru": "Создаёт и чистит 3D-существ/персонажей в Blender с экспортом прямо в Roblox Studio.",
+          "license": "MIT",
+          "source_repo": "https://github.com/VynoxGames/claude-roblox-blender-skill-uiverse",
+          "demo": true
+        },
+        {
+          "slug": "roblox-animation-audio-feedback",
+          "title_ru": "Roblox: анимация и звук",
+          "desc_ru": "Настраивает плавные анимации, отклик и звуковые эффекты в сценах Roblox Studio.",
+          "license": "MIT",
+          "source_repo": "https://github.com/AshExplained/roblox-skills",
+          "demo": false
+        },
+        {
+          "slug": "roblox-asset-pipeline",
+          "title_ru": "Roblox: пайплайн ассетов",
+          "desc_ru": "Организует сборку, оптимизацию и импорт 3D-ассетов для Roblox Studio.",
+          "license": "MIT",
+          "source_repo": "https://github.com/AshExplained/roblox-skills",
+          "demo": false
+        },
+        {
+          "slug": "roblox-game-ideas",
+          "title_ru": "Roblox: идеи сцен и игр",
+          "desc_ru": "Генерирует сильные идеи Roblox-режимов, ситуаций и сюжетов для роликов.",
+          "license": "MIT",
+          "source_repo": "https://github.com/AshExplained/roblox-skills",
+          "demo": false
+        },
+        {
+          "slug": "roblox-game-ux",
+          "title_ru": "Roblox: удобный интерфейс и сцены",
+          "desc_ru": "Проектирует чистый UX/UI и читаемую композицию сцен внутри Roblox.",
+          "license": "MIT",
+          "source_repo": "https://github.com/AshExplained/roblox-skills",
+          "demo": false
+        },
+        {
+          "slug": "roblox-creator-store-security-audit",
+          "title_ru": "Roblox: проверка безопасности ассетов",
+          "desc_ru": "Проверяет модели и скрипты из Creator Store перед добавлением в сцену.",
+          "license": "MIT",
+          "source_repo": "https://github.com/AshExplained/roblox-skills",
+          "demo": false
+        },
+        {
+          "slug": "blender-director",
+          "title_ru": "Blender: режиссёр 3D-сцен",
+          "desc_ru": "Управляет сборкой 3D-сцены от идеи и блокаута до освещения и рендера.",
+          "license": "MIT",
+          "source_repo": "https://github.com/arjun988/blender-skills",
+          "demo": false
+        },
+        {
+          "slug": "blender-modeler",
+          "title_ru": "Blender: 3D-моделирование",
+          "desc_ru": "Пошаговое создание чистых 3D-объектов и окружения в Blender.",
+          "license": "MIT",
+          "source_repo": "https://github.com/arjun988/blender-skills",
+          "demo": false
+        },
+        {
+          "slug": "blender-animation",
+          "title_ru": "Blender: 3D-анимация",
+          "desc_ru": "Настройка ключей анимации, движений, плавности и тайминга в Blender.",
+          "license": "MIT",
+          "source_repo": "https://github.com/arjun988/blender-skills",
+          "demo": false
+        },
+        {
+          "slug": "camera-cinematography",
+          "title_ru": "Blender: кинематографичная камера",
+          "desc_ru": "Ставит ракурсы, фокусное расстояние, пролёты и композицию в 3D.",
+          "license": "MIT",
+          "source_repo": "https://github.com/arjun988/blender-skills",
+          "demo": false
+        },
+        {
+          "slug": "cartoon-style",
+          "title_ru": "Blender: мультяшный 3D-стиль",
+          "desc_ru": "Настраивает стилизованные материалы, свет и силуэты под 3D-мультики.",
+          "license": "MIT",
+          "source_repo": "https://github.com/arjun988/blender-skills",
+          "demo": false
+        },
+        {
+          "slug": "anime-style",
+          "title_ru": "Blender: аниме-стиль (cel shading)",
+          "desc_ru": "Создаёт стилизованный аниме-рендер и контуры прямо в Blender.",
+          "license": "MIT",
+          "source_repo": "https://github.com/arjun988/blender-skills",
+          "demo": false
+        }
+      ]
     }
   ],
   "own_cards": [
@@ -1319,9 +1424,37 @@
         "роблокс шортс",
         "истории роблокс",
         "робакс",
-        "roblox studio"
+        "roblox studio",
+        "рб",
+        "роблокс студио",
+        "роблокс сцены",
+        "роблокс персонаж"
       ],
       "skill_refs": [
+        [
+          "13_roblox_blender_3d",
+          "blender-creature-roblox"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "roblox-animation-audio-feedback"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "roblox-asset-pipeline"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "roblox-game-ideas"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "roblox-game-ux"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "roblox-creator-store-security-audit"
+        ],
         [
           "02_script_hooks_retention",
           "shorts-hook-retention-script"
@@ -1329,25 +1462,9 @@
         [
           "04_visual_animation",
           "faceless-youtube-storyboard"
-        ],
-        [
-          "04_visual_animation",
-          "ai-camera-motion-prompt-director"
-        ],
-        [
-          "05_editing_mp4",
-          "shorts-safezone-ass-caption-engine"
-        ],
-        [
-          "06_packaging_seo",
-          "thumbnail-concepts"
         ]
       ],
-      "own_refs": [
-        "RU-P008",
-        "RU-P012",
-        "RU-P015"
-      ]
+      "own_refs": []
     },
     {
       "id": "2d_animation",
@@ -1418,34 +1535,46 @@
         "кино",
         "фильм",
         "ии видео",
-        "нейросеть видео"
+        "нейросеть видео",
+        "мульт 3д"
       ],
       "skill_refs": [
+        [
+          "13_roblox_blender_3d",
+          "blender-director"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "blender-modeler"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "blender-animation"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "camera-cinematography"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "cartoon-style"
+        ],
+        [
+          "13_roblox_blender_3d",
+          "anime-style"
+        ],
         [
           "04_visual_animation",
           "shortfilm-prompt"
         ],
         [
           "04_visual_animation",
-          "ai-camera-motion-prompt-director"
-        ],
-        [
-          "04_visual_animation",
           "realistic-video-prompting"
-        ],
-        [
-          "05_editing_mp4",
-          "video-editing-skill"
-        ],
-        [
-          "06_packaging_seo",
-          "youtube-title-thumbnail-ctr-lab"
         ]
       ],
       "own_refs": [
         "RU-P006",
-        "RU-P003",
-        "RU-P013"
+        "RU-P003"
       ]
     },
     {
